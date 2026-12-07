@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1021-remove-outermost-parentheses](https://github.com/HaniDwivedi/Data-Structure-Algorithm/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/HaniDwivedi/Data-Structure-Algorithm/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1768-merge-strings-alternately](https://github.com/HaniDwivedi/Data-Structure-Algorithm/tree/master/1768-merge-strings-alternately) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/HaniDwivedi/Data-Structure-Algorithm/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2409-count-days-spent-together](https://github.com/HaniDwivedi/Data-Structure-Algorithm/tree/master/2409-count-days-spent-together) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/HaniDwivedi/Data-Structure-Algorithm/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/HaniDwivedi/Data-Structure-Algorithm/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0605-can-place-flowers](https://github.com/HaniDwivedi/Data-Structure-Algorithm/tree/master/0605-can-place-flowers) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/HaniDwivedi/Data-Structure-Algorithm/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/HaniDwivedi/Data-Structure-Algorithm/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/HaniDwivedi/Data-Structure-Algorithm/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/HaniDwivedi/Data-Structure-Algorithm/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -162,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/HaniDwivedi/Data-Structure-Algorithm/tree/master/0877-stone-game) |
 | [0968-binary-tree-cameras](https://github.com/HaniDwivedi/Data-Structure-Algorithm/tree/master/0968-binary-tree-cameras) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/HaniDwivedi/Data-Structure-Algorithm/tree/master/1373-maximum-sum-bst-in-binary-tree) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/HaniDwivedi/Data-Structure-Algorithm/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Game Theory
 |  |
 | ------- |
